@@ -10,6 +10,7 @@
 
 ## JADWAL ClickUp / Timelane     
 Link ClickUp : Gantt | project uts & UAS | Fajar Fawwaz Atallah (Gantt) 
+
 Link Github : https://github.com/Fajarfawwaz/UAS_PEMROGRAMAN_MOBILE.git     
 Link Youtube : https://youtu.be/oV1UhpqHoo4?si=RhSvmbfHHchRLLSh  
 Link Tampilan Aplikasi Di Handphone : https://drive.google.com/file/d/10deC47Bo957PvoFJxY2RLwUpujYvkl2a/view?usp=
