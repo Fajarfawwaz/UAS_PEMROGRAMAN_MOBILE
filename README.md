@@ -9,7 +9,7 @@
 <img width="615" height="800" alt="Screenshot 2026-01-16 170809" src="https://github.com/user-attachments/assets/f0064f11-5fb5-4424-9410-33b090a87542" />
 
 ## JADWAL ClickUp / Timelane     
-Link ClickUp : Gantt | project uts & UAS | Fajar Fawwaz Atallah (Gantt) 
+Link ClickUp : [Gantt | project uts & UAS | Fajar Fawwaz Atallah (Gantt) ](https://app.clickup.com/90181768471/v/g/2kzm158q-638)
 
 Link Github : https://github.com/Fajarfawwaz/UAS_PEMROGRAMAN_MOBILE.git     
 Link Youtube : https://youtu.be/oV1UhpqHoo4?si=RhSvmbfHHchRLLSh  
